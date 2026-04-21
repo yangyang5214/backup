@@ -1,0 +1,12 @@
+# 由 backup 在首次使用默认路径 ~/.backup/s3.yaml 且文件不存在时自动生成。请修改 bucket/地域/密钥等。
+# 密钥建议用环境变量 AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY。
+
+s3:
+  endpoint: https://cos.ap-guangzhou.myqcloud.com
+  region: ap-guangzhou
+  bucket: mybucket-1250000000
+  access_key_id: ""
+  secret_access_key: ""
+  use_path_style: false
+
+prefix: backups/demo
